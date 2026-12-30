@@ -1,5 +1,7 @@
 # ICTEXAM activity module for Moodle
 
+**Developed by [ICT Innovations](https://ictinnovations.com/?utm_source=github&utm_medium=referral&utm_campaign=oss&utm_content=moodle-mod_ictexam)** · [All our open source projects](https://ictinnovations.com/projects/?utm_source=github&utm_medium=referral&utm_campaign=oss&utm_content=moodle-mod_ictexam)
+
 `mod_ictexam` adds an ICTEXAM assessment as a native activity in a Moodle course.
 Students open the activity and take the exam without leaving Moodle; their score is
 written back into a single Moodle grade item for the activity.
